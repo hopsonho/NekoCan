@@ -2,22 +2,25 @@
 
 **Windows 离线参考图板** · Windows 10 / 11 x64 · Beta · [English](#english)
 
-NekoCan 让你在同一张画布上对照图片、查看 3D 模型、标出修改意见。把图板置顶，在 Blender 或虚幻引擎里调整模型时，参考图就留在手边。编辑图板无需登录，可离线使用。
+在创作时，把参考素材、灵感和修改意见放在同一张画布上。你可以用 NekoCan 并排对比图片、随手标注细节、用思维导图梳理想法，也可以置顶图板，边创作边参考。编辑图板无需登录，可离线使用。
 
 [查看发布版本](https://github.com/hopsonho/NekoCan/releases) · [反馈问题](https://github.com/hopsonho/NekoCan/issues)
 
 本仓库用于介绍软件和发布免安装版。首个公开版本正在准备中。发布后，请从 Releases 下载 Windows 压缩包。
 
-## 用一台相机试试 NekoCan
+## 主要功能
 
-| 你想做什么 | 在画布上怎么做 |
+| 功能 | 操作与效果 |
 | --- | --- |
-| 对比六种机身配色 | 拖入渲染图，框选后点「排布」。其他参考图留在原位。 |
-| 把镜头特写和主图放在一起 | 在「层级大纲」中把特写拖为主图的子层。移动主图时，特写跟着走。还可以隐藏备选方案、锁定底图。 |
-| 说明快门键要改哪里 | 用画笔圈出按钮，画一条曲箭头指向细节。鼠标指到旁边，按 **T** 写下「快门再高一点」。 |
-| 让意见跟着图片走 | 选中图片、笔迹和文字，按 **C** 加半透明注释框。拖动标题，整组一起移动。 |
-| 整理设计思路 | 从主图连出「机身细节」和「配色方案」两条分支。选择思维导图模板自动排版，拖动父节点可移动整条分支。 |
-| 检查镜头比例 | 双击模型卡片旋转、缩放，切到白模查看轮廓。复制卡片，分别保留正面和侧面视角。 |
+| 自由画布 | 拖入图片和 3D 模型，自由缩放、平移和调整位置。可开启网格和轻微吸附。 |
+| 自动排布 | 框选多张图片，点击「排布」即可整齐排列，选区外的素材保持原位。 |
+| 图层管理 | 在层级大纲里拖动排序、设置父子关系。移动父层时子层跟随，也可以单独隐藏或锁定图层。 |
+| 画笔标注 | 用自由笔勾画轮廓、圈出细节，或用直线和曲线箭头标明方向。可调整颜色、粗细与线型。 |
+| 文本 | 按 **T** 在指针位置输入文字，自定义字体、字号、粗细和颜色。 |
+| 注释框 | 选中素材后按 **C** 添加半透明注释框。拖动标题，框内的图片、文字和笔迹一起移动。 |
+| 思维导图 | 拖动连接点建立层级，选择模板自动排版。移动父节点时整条分支跟随，退出编辑后保留连线。 |
+| 3D 查看 | 双击模型卡片旋转和缩放，切换材质或白模。复制卡片可为同一模型保留多个视角。 |
+| 保存与导出 | 保存可编辑的图板，导出选中素材的原件，或将可见画面导出为 PNG。 |
 
 ## 第一次使用
 
@@ -33,12 +36,15 @@ NekoCan 让你在同一张画布上对照图片、查看 3D 模型、标出修�
 
 ## English
 
-**NekoCan is an offline reference board for Windows 10 and 11 (x64).** Keep images, 3D models and review notes on one canvas. Pin it above your modeling app so you can check a design while you work.
+**NekoCan is an offline reference board for Windows 10 and 11 (x64).** Collect references, explore ideas and mark up your work on one canvas. Keep the board on top so your references stay in view while you create. You can edit offline without an account.
 
-- **Compare variations.** Arrange selected renders side by side. Nest detail shots under a parent layer so they move together, or hide and lock layers as needed.
-- **Mark up a design.** Sketch over an image, draw a curved arrow and press **T** to place text at the pointer. Press **C** to frame the selection and move the images and notes together.
-- **Map related ideas.** Connect references into branches, apply a layout and move an entire branch by dragging its parent.
-- **Inspect a model.** Orbit a model, switch to clay shading or keep several camera angles on separate cards. The viewer displays static meshes. Materials depend on the format and available textures.
+- **Canvas and layout.** Drag in images and 3D models, pan and zoom freely, or use the optional grid and snapping. Arrange selected images without moving the rest of the board.
+- **Layers.** Drag to reorder and nest layers. Move a parent and its children together, or hide and lock individual layers.
+- **Drawing and text.** Sketch, circle details and draw straight or curved arrows. Press **T** to add text at the pointer and customize the typography.
+- **Comment frames.** Press **C** to frame a selection. Drag the title to move the images, notes and strokes together.
+- **Mind maps.** Connect items, choose a layout and move entire branches. The links remain visible after you finish editing.
+- **3D viewing.** Rotate and zoom, switch between materials and clay shading, or save multiple views of a model. The viewer displays static meshes. Materials depend on the format and available textures.
+- **Save and export.** Save an editable board, export selected original assets or share the visible board as a PNG.
 
 Press **F1** for the eight-step tutorial and an editable practice board. Scroll to zoom, drag with the middle mouse button to pan, and press **F** to fit the board. Save an editable .ncan file with **Ctrl + S** or export the visible board as a PNG.
 
