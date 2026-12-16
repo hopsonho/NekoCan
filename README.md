@@ -4,9 +4,11 @@
 
 在创作时，把参考素材、灵感和修改意见放在同一张画布上。你可以用 NekoCan 并排对比图片、随手标注细节、用思维导图梳理想法，也可以置顶图板，边创作边参考。编辑图板无需登录，可离线使用。
 
-[查看发布版本](https://github.com/hopsonho/NekoCan/releases) · [反馈问题](https://github.com/hopsonho/NekoCan/issues)
+**[下载 Windows x64 免安装版 · 1.39.1 Beta（约 71 MB）](https://github.com/hopsonho/NekoCan/releases/download/v1.39.1-beta/NekoCan-1.39.1-Beta-Windows-x64.zip)**
 
-本仓库用于介绍软件和发布免安装版。首个公开版本正在准备中。发布后，请从 Releases 下载 Windows 压缩包。
+[发行说明](https://github.com/hopsonho/NekoCan/releases/tag/v1.39.1-beta) · [SHA-256 校验清单](https://github.com/hopsonho/NekoCan/releases/download/v1.39.1-beta/SHA256SUMS.txt) · [反馈问题](https://github.com/hopsonho/NekoCan/issues)
+
+完整解压后运行 `NekoCan/NekoCan.exe`，请保留 `_internal` 文件夹。此测试版未签名，仅供个人非商业试用。
 
 ## 主要功能
 
@@ -30,13 +32,19 @@
 
 支持 FBX、OBJ、GLB、glTF 等模型格式。3D 视口显示静态网格，材质效果取决于文件格式与贴图。使用外部贴图时，请保留原有文件夹结构。
 
-**仅供个人非商业试用。** 商用授权与问题反馈请联系 [562454835@qq.com](mailto:562454835@qq.com)。
+商用授权与问题反馈请联系 [562454835@qq.com](mailto:562454835@qq.com)。
 
 ---
 
 ## English
 
 **NekoCan is an offline reference board for Windows 10 and 11 (x64).** Collect references, explore ideas and mark up your work on one canvas. Keep the board on top so your references stay in view while you create. You can edit offline without an account.
+
+**[Download NekoCan 1.39.1 Beta for Windows x64 (portable ZIP, 71 MB)](https://github.com/hopsonho/NekoCan/releases/download/v1.39.1-beta/NekoCan-1.39.1-Beta-Windows-x64.zip)**
+
+[Release notes](https://github.com/hopsonho/NekoCan/releases/tag/v1.39.1-beta) · [SHA-256 checksums](https://github.com/hopsonho/NekoCan/releases/download/v1.39.1-beta/SHA256SUMS.txt)
+
+Extract the entire ZIP and run `NekoCan/NekoCan.exe`. Keep the `_internal` folder in place. This beta is unsigned. For personal, non-commercial evaluation only.
 
 - **Canvas and layout.** Drag in images and 3D models, pan and zoom freely, or use the optional grid and snapping. Arrange selected images without moving the rest of the board.
 - **Layers.** Drag to reorder and nest layers. Move a parent and its children together, or hide and lock individual layers.
@@ -48,4 +56,4 @@
 
 Press **F1** for the eight-step tutorial and an editable practice board. Scroll to zoom, drag with the middle mouse button to pan, and press **F** to fit the board. Save an editable .ncan file with **Ctrl + S** or export the visible board as a PNG.
 
-The first public Windows build is in preparation. Portable builds will appear under [Releases](https://github.com/hopsonho/NekoCan/releases). For personal, non-commercial evaluation only. For feedback or commercial licensing, contact [562454835@qq.com](mailto:562454835@qq.com).
+For feedback or commercial licensing, contact [562454835@qq.com](mailto:562454835@qq.com).
